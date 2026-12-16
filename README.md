@@ -1,4 +1,4 @@
-### Hi, I'm Luiz Simões 👋
+### Hi, I'm Luiz Simões
 
 I build AI agents, mainly with LangChain, and share what I learn in notes and projects.
 
